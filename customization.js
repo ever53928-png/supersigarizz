@@ -78,7 +78,7 @@ localStorage.removeItem('activeTextColor');
 
 // Reset Favicon & Title
 changeFavicon('https://gitlab.com/arcade_v/arcade_v_images/-/raw/main/favicon/logo.png');
-changeTitle('Arcade 4');
+changeTitle('Evers Arcade 5');
 
 // Reset Theme
 changetheme('https://cdn.jsdelivr.net/gh/ever53928-png/supersigarizz@main/ef9ac88a75a0dbcb86e72803725796bd.png');
